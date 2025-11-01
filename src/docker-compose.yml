@@ -1,0 +1,12 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: medsreminder-pg
+    environment:
+      POSTGRES_DB: medsreminder
+      POSTGRES_USER: medsreminder
+      POSTGRES_PASSWORD: medsreminder
+    ports:
+      - "5432:5432"
+    volumes:
+      - ../../../databases/pgdata_medsreminder:/var/lib/postgresql/data
